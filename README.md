@@ -5,7 +5,7 @@
 This repository is the first project in my portfolio: the website for my own business, House Of Cards, an online store for card games, board games and party games delivered countrywide.
 
 **Live site:** https://houseofcardske.github.io/House-Of-Cards/
-
+![House Of Cards website](screenshot.png)
 ---
 
 ## About this project
